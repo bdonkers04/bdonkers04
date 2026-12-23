@@ -1,46 +1,44 @@
-# Hi, I'm Brandon 
+# Hi, I'm Brandon
 
-# 🚀 About Me
-💻 I build projects in software development & game development
-🤖 Interested in AI, automation, and problem solving
-🎮 Currently developing a 3D title in Godot
-📚 Always learning and improving my skills
+I'm a software integration developer in Calgary. I spent nearly three years at Ricoh Canada building API integrations, automation workflows and SQL Server solutions for clients. Before software, I was a Red Seal electrician.
 
-# 🛠️ Tech Stack
+I'm now studying computer science at Athabasca University with a minor in AI, and building a 3D game in Godot.
+
+[LinkedIn](https://www.linkedin.com/in/brandon-donkersloot-54612723a/)
+
+## Featured projects
+
 <table>
-  <tr>
-    <th>Languages</th>
-    <th>Tools</th>
-  </tr>
-  <tr>
-    <td>
-      <ul>
-        <li>C#</li>
-        <li>Python</li>
-        <li>JavaScript</li>
-        <li>Java</li>
-        <li>SQL</li>
-        <li>Node.js</li>
-        <li>.NET Core</li>
-        <li>HTML / CSS</li>
-      </ul>
-    </td>
-    <td>
-      <ul>
-        <li>Godot</li>
-        <li>Git</li>
-        <li>SQL Server</li>
-        <li>Docker</li>
-        <li>Linux</li>
-        <li>Windows</li>
-      </ul>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/bdonkers04/pulsewatch"><img src="assets/pulsewatch.png" alt="PulseWatch dashboard showing three healthy endpoints"></a>
+<h3><a href="https://github.com/bdonkers04/pulsewatch">PulseWatch</a></h3>
+<p>An API uptime monitor. A background worker checks every endpoint at the same time, and a live dashboard shows uptime, latency and incidents.</p>
+<p><code>C#</code> <code>ASP.NET Core 9</code> <code>REST API</code></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://bdonkers04.github.io/js-space-invaders/"><img src="assets/space-invaders.png" alt="Space Invaders gameplay with an X-Wing facing rows of TIE Fighters"></a>
+<h3><a href="https://github.com/bdonkers04/js-space-invaders">Space Invaders</a></h3>
+<p>A browser arcade game with a warp-speed starfield, written without a game engine or framework. <a href="https://bdonkers04.github.io/js-space-invaders/"><b>Play it now</b></a></p>
+<p><code>JavaScript</code> <code>HTML5 Canvas</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/bdonkers04/ledger-lab">LedgerLab</a></h3>
+<p>A banking simulator about moving money safely: transfers that can't deadlock, duplicate requests that only count once, and a full audit trail.</p>
+<p><code>Java 21</code> <code>Concurrency</code> <code>Idempotency</code></p>
+</td>
+<td width="50%" valign="top">
+<h3>Bunnies vs Chickens <sub>in development</sub></h3>
+<p>A third-person 3D game. So far it has an over-the-shoulder aiming camera, weapon pickup, and blended movement and rifle animations. The code is private for now.</p>
+<p><code>Godot 4</code> <code>GDScript</code></p>
+</td>
+</tr>
 </table>
 
----
+## What I work with
 
-### Projects
-
-[Space Invaders](https://bdonkers04.github.io/js-space-invaders/)  
-[File Explorer](https://github.com/bdonkers04/python-file-explorer)  
+**Languages:** C#, Python, JavaScript, Java, SQL<br>
+**Integration and data:** REST APIs, JSON, MQTT, SQL Server, relational database design<br>
+**Tools:** .NET, Git, Godot, Claude Code, OpenAI Codex
