@@ -13,8 +13,8 @@ I'm now studying computer science at Athabasca University with a minor in AI, an
 <td width="50%" valign="top">
 <a href="https://github.com/bdonkers04/pulsewatch"><img src="assets/pulsewatch.png" alt="PulseWatch dashboard showing three healthy endpoints"></a>
 <h3><a href="https://github.com/bdonkers04/pulsewatch">PulseWatch</a></h3>
-<p>An API uptime monitor. A background worker checks every endpoint at the same time, and a live dashboard shows uptime, latency and incidents.</p>
-<p><code>C#</code> <code>ASP.NET Core 9</code> <code>REST API</code></p>
+<p>An API uptime monitor. A background worker checks every endpoint at the same time, and a live dashboard shows uptime, latency and incidents. History is stored in SQLite with hand-written SQL, and tests run on every push.</p>
+<p><code>C#</code> <code>ASP.NET Core 9</code> <code>SQLite</code> <code>REST API</code></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://bdonkers04.github.io/js-space-invaders/"><img src="assets/space-invaders.png" alt="Space Invaders gameplay with an X-Wing facing rows of TIE Fighters"></a>
@@ -26,7 +26,7 @@ I'm now studying computer science at Athabasca University with a minor in AI, an
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/bdonkers04/ledger-lab">LedgerLab</a></h3>
-<p>A banking simulator about moving money safely: transfers that can't deadlock, duplicate requests that only count once, and a full audit trail.</p>
+<p>A banking simulator about moving money safely: transfers that can't deadlock, duplicate requests that only count once, and a full audit trail. Tests run on every push.</p>
 <p><code>Java 21</code> <code>Concurrency</code> <code>Idempotency</code></p>
 </td>
 <td width="50%" valign="top">
