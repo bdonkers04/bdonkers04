@@ -10,6 +10,14 @@ I'm now studying computer science at Athabasca University with a minor in AI, an
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/bdonkers04/motorwatch"><img src="assets/motorwatch.png" alt="MotorWatch dashboard showing two healthy motors, one overheating and one offline"></a>
+<h3><a href="https://github.com/bdonkers04/motorwatch">MotorWatch</a></h3>
+<p>Monitors three-phase motors over MQTT and flags faults like phase loss, overload and overheating. It brings together my work as an electrician and as a developer. The motors are simulated, and the whole system starts with one Docker command.</p>
+<p><code>C#</code> <code>SQL Server</code> <code>MQTT</code> <code>Docker</code></p>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/bdonkers04/pulsewatch"><img src="assets/pulsewatch.png" alt="PulseWatch dashboard showing three healthy endpoints"></a>
 <h3><a href="https://github.com/bdonkers04/pulsewatch">PulseWatch</a></h3>
